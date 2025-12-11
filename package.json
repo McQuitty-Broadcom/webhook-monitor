@@ -1,0 +1,18 @@
+{
+  "name": "webhook-monitor",
+  "version": "1.0.0",
+  "main": "whmonitor.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "chokidar": "^3.6.0",
+    "dotenv": "^16.4.5",
+    "readdirp": "^5.0.0"
+  }
+}
