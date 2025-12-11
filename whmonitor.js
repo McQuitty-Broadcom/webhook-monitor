@@ -8,7 +8,7 @@ require('dotenv').config();
 
 // ==================== CONFIGURATION ====================
 const WATCH_FOLDER = process.env.WATCH_FOLDER || './hooks';
-const WEBHOOK_URL = process.env.WEBHOOK_URL || 'http://10.252.104.137:9999/generic-webhook-trigger/invoke?token=test';
+const WEBHOOK_URL = process.env.WEBHOOK_URL || 'http://xxxx:9999/generic-webhook-trigger/invoke?token=test';
 const POLL_INTERVAL = parseInt(process.env.POLL_INTERVAL) || 1000; // ms
 const PROCESSED_FOLDER = process.env.PROCESSED_FOLDER || './processed';
 const FAILED_FOLDER = process.env.FAILED_FOLDER || './failed';
